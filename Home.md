@@ -17,4 +17,4 @@ NoRec.US is an Illinois-centered surveillance research project. The website is t
 - [[FOIA and Research Tools]]
 - [[Privacy]]
 
-The current site dataset contains **82 structured evidence records**.
+The current dataset represented here contains **82 structured evidence records** and **17 surveillance-system entries**.

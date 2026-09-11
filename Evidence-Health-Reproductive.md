@@ -7,7 +7,7 @@
 **Context:** GENETIC DATA / HEALTH BREACH / FTC RECORD  
 **Sequence:** Consumer genetic/health service → unauthorized access → raw genotype and health information exposed  
 
-FTC health-breach records describe a Vitagene incident involving unauthorized access to sensitive consumer information including raw genotype data, partial genetic-trait information and health/wellness information.
+Federal health-breach records include an incident involving Vitagene, a consumer health and genetics service. The exposed information included raw genotype data, partial information concerning genetic traits and health and wellness information.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/vitagene-genetic-data-breach/)
 
@@ -19,7 +19,7 @@ FTC health-breach records describe a Vitagene incident involving unauthorized ac
 **Context:** FLO / FERTILITY APP / FTC  
 **Sequence:** Period / fertility data → marketing and analytics providers → FTC privacy enforcement  
 
-The FTC alleged that Flo Health shared sensitive health information from millions of users with Facebook, Google and other analytics firms after promising users that their health data would be kept private. The FTC said disclosures included app events revealing pregnancy.
+The FTC alleged that Flo Health, developer of the Flo Period & Ovulation Tracker, promised users that their health information would be kept private and used only to provide app services. According to the FTC, Flo nevertheless disclosed sensitive health data from millions of users to marketing and analytics providers including Facebook, Google, AppsFlyer and Flurry.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/flo-health-ftc/)
 
@@ -32,7 +32,7 @@ The FTC alleged that Flo Health shared sensitive health information from million
 **Context:** PREMOM / OVULATION TRACKING / FTC  
 **Sequence:** Fertility tracking + location/device identifiers → analytics / marketing firms → federal enforcement  
 
-The FTC said Premom users could log periods, upload ovulation-test images and import health data from other apps and devices. The agency charged that the developer shared sensitive health and personal information with Google, AppsFlyer and two China-based firms without adequate notice or consent.
+Premom marketed itself as an ovulation and fertility tracker. Users could log menstrual information, upload images of ovulation test strips and import health information from other devices or apps. In 2023, the FTC charged developer Easy Healthcare with deceiving users about disclosures of sensitive information.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/premom-ftc/)
 
@@ -45,7 +45,7 @@ The FTC said Premom users could log periods, upload ovulation-test images and im
 **Context:** GOODRX / PRESCRIPTION DATA / FTC  
 **Sequence:** Prescription searches and purchases → Facebook / Google / ad-tech → targeted health advertising  
 
-The FTC alleged that GoodRx shared users' prescription medications and health conditions with Facebook, Google, Criteo and others after promising not to share personal health information with advertisers. The company agreed to a $1.5 million civil penalty and restrictions on future sharing.
+GoodRx collects health information through prescription searches, coupons, telehealth services and confirmations from pharmacy-benefit managers when users purchase medication with a GoodRx coupon. In 2023, the FTC brought its first enforcement action under the Health Breach Notification Rule against the company.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/goodrx-ftc/)
 
@@ -58,7 +58,7 @@ The FTC alleged that GoodRx shared users' prescription medications and health co
 **Context:** BETTERHELP / MENTAL HEALTH / FTC  
 **Sequence:** Counseling intake data → Facebook / Snapchat / ad-tech → targeted advertising → $7.8 million settlement  
 
-The FTC alleged that BetterHelp disclosed email addresses, IP addresses and answers to personal health questions to Facebook, Snapchat, Criteo and Pinterest for advertising despite privacy promises. The final order required a $7.8 million payment and prohibited sharing health data for advertising.
+BetterHelp marketed online counseling through services including BetterHelp, Teen Counseling, Pride Counseling, Faithful Counseling and others. The FTC alleged that consumers were promised limited use of their personal health information but that BetterHelp disclosed email addresses, IP addresses and answers to personal health questions to Facebook, Snapchat, Criteo and Pinterest for advertising.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/betterhelp-ftc/)
 
@@ -70,7 +70,7 @@ The FTC alleged that BetterHelp disclosed email addresses, IP addresses and answ
 **Context:** CEREBRAL / TELEHEALTH / FTC  
 **Sequence:** Telehealth relationship → sensitive data → advertising disclosure allegations → federal settlement  
 
-The FTC charged Cerebral with disclosing sensitive personal health information and other sensitive data to third parties for advertising and with failing to adequately secure consumer data. The company agreed to an order restricting those practices and monetary relief.
+In 2024, the FTC and Department of Justice announced a proposed settlement with online mental-health provider Cerebral. The government alleged that Cerebral disclosed sensitive personal health information and other sensitive consumer data to third parties for advertising purposes and failed to adequately secure consumer information.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/cerebral-ftc/)
 
@@ -83,7 +83,7 @@ The FTC charged Cerebral with disclosing sensitive personal health information a
 **Context:** NEBRASKA / FACEBOOK MESSAGES / ABORTION PROSECUTION  
 **Sequence:** Private messages → warrant → platform disclosure → abortion-related criminal charges and prosecution  
 
-Norfolk, Nebraska investigators obtained private Facebook Messenger communications between Celeste Burgess and her mother, Jessica Burgess, through a search warrant. Court records and later reporting showed the messages were used as evidence in charges involving an abortion beyond Nebraska's then-20-week limit and concealment/disposal of fetal remains.
+In 2022, Norfolk, Nebraska police investigated then-17-year-old Celeste Burgess and her mother, Jessica Burgess, after receiving information about the death and burial of a fetus. Investigators obtained a search warrant for private Facebook Messenger communications between the two.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/burgess-facebook-abortion-case/)
 

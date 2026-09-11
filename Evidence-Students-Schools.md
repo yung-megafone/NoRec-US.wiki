@@ -7,7 +7,7 @@
 **Context:** MARYLAND / SCHOOL AI GUN DETECTION / FALSE ALERT  
 **Sequence:** AI weapon flag → alert reviewed and canceled → communication failure → armed police response  
 
-At Kenwood High School in Baltimore County, an AI gun-detection system flagged student Taki Allen while he was holding a bag of Doritos. School safety personnel reportedly reviewed and canceled the alert, but a communication breakdown still led to police being called. Allen said officers approached with guns drawn, ordered him down, handcuffed and searched him. No weapon was found.
+In October 2025, Taki Allen was outside Kenwood High School after football practice when Baltimore County Public Schools' Omnilert gun-detection system flagged an image of him holding a bag of Doritos as a possible firearm. Allen told reporters that multiple officers arrived, pointed guns at him, ordered him to the ground, handcuffed him and searched him. No weapon was found.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/taki-allen-doritos/)
 
@@ -20,7 +20,7 @@ At Kenwood High School in Baltimore County, an AI gun-detection system flagged s
 **Context:** FLORIDA / ZEROEYES / FALSE WEAPON ALERT  
 **Sequence:** AI detection + human review → suspected rifle alert → police response and Code Red lockdown  
 
-At Lawton Chiles Middle School in Florida, ZeroEyes software flagged a student carrying a clarinet as a suspected rifle. Human review did not prevent escalation. Police responded and the school entered a Code Red lockdown before officials determined the suspected weapon was a band instrument.
+In December 2025, Lawton Chiles Middle School in Seminole County, Florida entered a Code Red lockdown after ZeroEyes gun-detection software flagged an image of a student holding a clarinet. Reporting based on police records said the alert described a person in camouflage holding a suspected rifle in a shouldered position.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/clarinet-zeroeyes/)
 
@@ -33,7 +33,7 @@ At Lawton Chiles Middle School in Florida, ZeroEyes software flagged a student c
 **Context:** OKLAHOMA / GAGGLE / CHILLING EFFECT  
 **Sequence:** School-device monitoring → self-censorship → reduced willingness to ask private questions  
 
-In an AP/Seattle Times investigation of student-monitoring software, Zoe Reiland described avoiding personal searches on her school Chromebook after learning that Gaggle monitored student activity. She summarized the effect as being 'too scared to be curious.'
+A joint Associated Press and Seattle Times investigation examined school monitoring products including Gaggle, which scans activity on school accounts and devices for content associated with self-harm, violence, bullying and other risks. Oklahoma student Zoe Reiland said that after learning about the monitoring, she stopped using her school Chromebook for private questions, including questions about menstruation.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/zoe-reiland-gaggle/)
 
@@ -45,7 +45,7 @@ In an AP/Seattle Times investigation of student-monitoring software, Zoe Reiland
 **Context:** WASHINGTON / GAGGLE / DATA CUSTODY  
 **Sequence:** Monitoring creates sensitive records → records request mishandled → student material exposed  
 
-The AP/Seattle Times investigation found that Vancouver Public Schools inadvertently provided reporters access to nearly 3,500 unredacted student documents generated in the context of school monitoring. The material contained highly sensitive information and was accessible through unprotected links.
+Vancouver Public Schools in Washington used Gaggle to monitor activity on school accounts and devices. During an Associated Press / Seattle Times investigation, the district inadvertently provided access to nearly 3,500 unredacted student documents containing sensitive information, including material related to mental health, bullying, sexuality and family problems.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/vancouver-gaggle-records/)
 
@@ -58,7 +58,7 @@ The AP/Seattle Times investigation found that Vancouver Public Schools inadverte
 **Sequence:** Vehicle-location evidence + private surveillance → residency inference → children removed from school  
 **Geography:** Alsip, Cook County, IL  
 
-NBC Chicago documented how Alsip Hazelgreen Oak Lawn School District 126 used license-plate data and private-investigator surveillance as part of residency investigations. Tatiana Philips said her cars were photographed at work, a mall, her mother's house and her apartment. The district concluded her family did not reside in the district and her 6- and 11-year-old children were disenrolled. NBC later interviewed Philips inside the Alsip apartment where she said she had lived for nearly two years.
+In 2026, NBC 5 Chicago documented Illinois school districts using license-plate-recognition data, commercial investigative databases and private investigators for student-residency verification. In one District 126 case, Tatiana Philips said she had been followed for months without knowing it. Records included photographs of her vehicles at work, at a mall, at her mother's home and behind her apartment.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/alsip-school-residency-surveillance/)
 
@@ -72,7 +72,7 @@ NBC Chicago documented how Alsip Hazelgreen Oak Lawn School District 126 used li
 **Sequence:** 25,000 students across 24 schools → 700+ interventions → police involved in some cases  
 **Geography:** Chicago, Cook County, IL  
 
-A ProPublica Illinois/WBEZ investigation found that CPS analysts monitored public-facing social media at 24 schools covering roughly 25,000 students. More than 700 students were called into interventions over four years; police were brought in or informed in at least 87 of more than 400 incident reports reviewed by reporters. Many students and parents did not know the program existed.
+Beginning in 2015, Chicago Public Schools operated a program called Connect and Redirect to Respect that monitored students' public-facing social media for indications of gang involvement or violence. The program began at 16 schools and expanded to 24, covering roughly 25,000 students. It was supported by a $2.2 million U.S. Department of Justice grant.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/cps-student-social-media-monitoring/)
 
@@ -85,7 +85,7 @@ A ProPublica Illinois/WBEZ investigation found that CPS analysts monitored publi
 **Context:** NEW YORK / SCHOOL FACIAL RECOGNITION / POLICY REVERSAL  
 **Sequence:** Facial recognition deployed → parent/student opposition and litigation → statewide moratorium halted use  
 
-Lockport City School District activated a facial-recognition system in January 2020. Parents, students and civil-liberties groups challenged the program. New York enacted a statewide moratorium on biometric surveillance in schools in December 2020, halting Lockport's system while the state studied the technology.
+Lockport City School District in New York activated a facial-recognition system in January 2020 after years of controversy over the project. Parents and students organized against the system, and the New York Civil Liberties Union sued state education officials over approval of the deployment.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/lockport-school-facial-recognition/)
 
@@ -98,7 +98,7 @@ Lockport City School District activated a facial-recognition system in January 2
 **Context:** ARIZONA / VERKADA / FACIAL-RECOGNITION CAPABILITY  
 **Sequence:** Facial-recognition capability present → district says feature off → board approval and family opt-in required before activation  
 
-Buckeye Union High School District installed Verkada cameras with AI capabilities across its campuses. After backlash over the system and surveillance-themed signage, the district said facial recognition had not been enabled and would require governing-board approval plus an opt-in process for families before use.
+In 2026, Buckeye Union High School District in Arizona drew criticism after installing Verkada cameras with AI capabilities across its campuses. Students and community members objected not only to the technology but also to hallway signs telling students they were being watched.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/buckeye-verkada-facial-recognition-disabled/)
 

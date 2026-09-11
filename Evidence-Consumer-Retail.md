@@ -7,7 +7,7 @@
 **Context:** CONSUMER SURVEILLANCE / PRICING  
 **Sequence:** Observe → profile → change the offer  
 
-The FTC's surveillance-pricing study examined documents from intermediary firms that help businesses algorithmically tailor prices and promotions. Its initial findings said inputs can include precise location, demographics, browsing patterns, shopping history, mouse movements and products left unpurchased in a cart. This is different from ordinary dynamic pr…
+The FTC's surveillance-pricing study examined documents from intermediary firms that help businesses algorithmically tailor prices and promotions. Its initial findings said inputs can include precise location, demographics, browsing patterns, shopping history, mouse movements and products left unpurchased in a cart.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/surveillance-pricing/)
 
@@ -20,7 +20,7 @@ The FTC's surveillance-pricing study examined documents from intermediary firms 
 **Context:** RITE AID / FACIAL RECOGNITION / FTC ENFORCEMENT  
 **Sequence:** False biometric match → police called → customer expelled before error recognized  
 
-From 2012 through 2020, Rite Aid used facial-recognition technology in hundreds of stores to identify alleged shoplifters and other “persons of interest.” In a federal complaint, the FTC alleged that the program produced thousands of false-positive matches and that Rite Aid failed to take reasonable precautions before attaching real-world consequences to tho…
+From 2012 through 2020, Rite Aid used facial-recognition technology in hundreds of stores to identify alleged shoplifters and other “persons of interest.” In a federal complaint, the FTC alleged that the program produced thousands of false-positive matches and that Rite Aid failed to take reasonable precautions before attaching real-world consequences to those alerts.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/rite-aid-blonde/)
 
@@ -32,7 +32,7 @@ From 2012 through 2020, Rite Aid used facial-recognition technology in hundreds 
 **Context:** RITE AID / FACIAL RECOGNITION / CHILD  
 **Sequence:** False alert → child searched → documented emotional harm  
 
-The FTC's complaint also alleges that a Rite Aid employee stopped and searched an 11-year-old girl because of a false match. Her mother reported missing work because her daughter was so distressed afterward. The FTC said consumers were not adequately informed about the facial-recognition program and that employees had been instructed not to disclose the tech…
+The FTC's complaint also alleges that a Rite Aid employee stopped and searched an 11-year-old girl because of a false match. Her mother reported missing work because her daughter was so distressed afterward.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/rite-aid-child/)
 
@@ -45,7 +45,7 @@ The FTC's complaint also alleges that a Rite Aid employee stopped and searched a
 **Context:** RITE AID / AUTOMATION BIAS / SCALE  
 **Sequence:** Physically implausible pattern → automated alerts continued  
 
-The FTC described a five-day period in which Rite Aid's system generated more than 900 alerts at more than 130 stores across the country, all supposedly involving one enrolled person. The geographic pattern itself made the result implausible, yet the system continued producing alerts. Why it matters: Scale can make an obviously bad system look authoritative.…
+The FTC described a five-day period in which Rite Aid's system generated more than 900 alerts at more than 130 stores across the country, all supposedly involving one enrolled person. The geographic pattern itself made the result implausible, yet the system continued producing alerts.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/rite-aid-scale/)
 
@@ -57,7 +57,7 @@ The FTC described a five-day period in which Rite Aid's system generated more th
 **Context:** GM / ONSTAR / LEXISNEXIS / VERISK / INSURANCE  
 **Sequence:** Vehicle telemetry → data broker / consumer report → insurer → price or coverage consequence  
 
-The FTC alleged that General Motors and OnStar collected precise geolocation and driving-behavior information from millions of vehicles and provided driving information to consumer-reporting companies, including LexisNexis and Verisk. The data could include hard braking, speeding and late-night driving. Insurers used resulting reports in decisions that could…
+The FTC alleged that General Motors and OnStar collected precise geolocation and driving-behavior information from millions of vehicles and provided driving information to consumer-reporting companies, including LexisNexis and Verisk. The data could include hard braking, speeding and late-night driving. Insurers used resulting reports in decisions that could include increased premiums, cancellation or denial of coverage.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/gm-lexisnexis/)
 
@@ -70,7 +70,7 @@ The FTC alleged that General Motors and OnStar collected precise geolocation and
 **Context:** CHEVROLET BOLT / 258-PAGE CONSUMER REPORT  
 **Sequence:** Connected-car behavior → 640-trip record → insurer queries → reported 21% premium increase  
 
-The New York Times reported that 65-year-old Chevrolet Bolt owner Kenn Dahl saw his automobile-insurance cost rise by 21 percent. After being told his LexisNexis report was a factor, he requested it. The resulting 258-page consumer disclosure included more than 130 pages describing six months of Bolt driving, including 640 trips and events characterized as h…
+The New York Times reported that 65-year-old Chevrolet Bolt owner Kenn Dahl saw his automobile-insurance cost rise by 21 percent. After being told his LexisNexis report was a factor, he requested it. The resulting 258-page consumer disclosure included more than 130 pages describing six months of Bolt driving, including 640 trips and events characterized as hard braking, rapid acceleration and speeding.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/kenn-dahl/)
 
@@ -79,7 +79,7 @@ The New York Times reported that 65-year-old Chevrolet Bolt owner Kenn Dahl saw 
 **Context:** VIZIO / AUTOMATIC CONTENT RECOGNITION / FTC  
 **Sequence:** Screen content → viewing history → IP address / aggregation → advertising and cross-device targeting  
 
-In 2017, the FTC and New Jersey alleged that Vizio televisions captured second-by-second information about what consumers watched. The system did not only observe Vizio apps: the FTC said it could recognize content from cable and over-the-air broadcasts as well as set-top boxes, streaming devices and DVD players. The FTC said viewing data was associated with…
+In 2017, the FTC and New Jersey alleged that Vizio televisions captured second-by-second information about what consumers watched. The system did not only observe Vizio apps: the FTC said it could recognize content from cable and over-the-air broadcasts as well as set-top boxes, streaming devices and DVD players.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/vizio-acr/)
 
@@ -91,7 +91,7 @@ In 2017, the FTC and New Jersey alleged that Vizio televisions captured second-b
 **Context:** TARGET / PURCHASE HISTORY / PREDICTIVE PROFILING  
 **Sequence:** Purchase history → statistical inference → sensitive marketing category  
 
-Reporting on Target's analytics described a pregnancy-prediction model based on patterns across ordinary purchases. The widely repeated anecdote about pregnancy-related coupons reaching a teenage shopper before her father knew she was pregnant comes through secondary reporting and should not be treated as equivalent to a regulator's complaint or court findin…
+Reporting on Target's analytics described a pregnancy-prediction model based on patterns across ordinary purchases. The widely repeated anecdote about pregnancy-related coupons reaching a teenage shopper before her father knew she was pregnant comes through secondary reporting and should not be treated as equivalent to a regulator's complaint or court finding.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/target-pregnancy/)
 
@@ -100,7 +100,7 @@ Reporting on Target's analytics described a pregnancy-prediction model based on 
 **Context:** THE RETAIL EQUATION / CONSUMER REPORTING  
 **Sequence:** Return behavior → consumer report / fraud-abuse analysis → merchant decision  
 
-The Consumer Financial Protection Bureau lists The Retail Equation among specialty consumer-reporting companies. CFPB describes the company as monitoring and reporting retail product returns and suspected exchange fraud and abuse to merchants. Consumers can request their report and dispute inaccurate information. Why it matters: Most people expect credit bur…
+The Consumer Financial Protection Bureau lists The Retail Equation among specialty consumer-reporting companies. CFPB describes the company as monitoring and reporting retail product returns and suspected exchange fraud and abuse to merchants. Consumers can request their report and dispute inaccurate information.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/retail-equation/)
 
@@ -112,7 +112,7 @@ The Consumer Financial Protection Bureau lists The Retail Equation among special
 **Context:** CAESARS / LOYALTY DATABASE / DATA BREACH  
 **Sequence:** Customer identification retained → centralized database → attacker obtains copy  
 
-In a 2023 SEC filing, Caesars disclosed that an attacker acquired a copy of its loyalty-program database. The company said the database included driver's-license numbers and/or Social Security numbers for a significant number of members. Why it matters: Casinos have unusually strong fraud and security reasons for identifying customers. That does not eliminat…
+In a 2023 SEC filing, Caesars disclosed that an attacker acquired a copy of its loyalty-program database. The company said the database included driver's-license numbers and/or Social Security numbers for a significant number of members.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/caesars-breach/)
 
@@ -124,7 +124,7 @@ In a 2023 SEC filing, Caesars disclosed that an attacker acquired a copy of its 
 **Context:** MGM RESORTS / CUSTOMER DATA / DATA BREACH  
 **Sequence:** Customer records → breach → identity information outside custodian's control  
 
-MGM Resorts disclosed that its 2023 cybersecurity incident involved customer information including names, contact information, gender, dates of birth and driver's-license numbers. For a limited number of customers, Social Security and passport numbers were also affected. Why it matters: A compelling reason to collect information is not the same thing as a gu…
+MGM Resorts disclosed that its 2023 cybersecurity incident involved customer information including names, contact information, gender, dates of birth and driver's-license numbers. For a limited number of customers, Social Security and passport numbers were also affected.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/mgm-breach/)
 
@@ -136,7 +136,7 @@ MGM Resorts disclosed that its 2023 cybersecurity incident involved customer inf
 **Context:** FORD / PATENTS / DRIVER STATE / BEHAVIOR  
 **Sequence:** RESEARCH / PATENT — CAPABILITY DOCUMENTATION, NOT DEPLOYMENT EVIDENCE  
 
-Ford Global Technologies has filed and received patents describing systems that detect driver drowsiness or changes in driver behavior. Examples include a 2003 filing describing drowsiness detection connected to a remote service center, a 2014 filing for driver-drowsiness detection, and later patents describing driver activity or attentiveness monitoring. Th…
+Ford Global Technologies has filed and received patents describing systems that detect driver drowsiness or changes in driver behavior. Examples include a 2003 filing describing drowsiness detection connected to a remote service center, a 2014 filing for driver-drowsiness detection, and later patents describing driver activity or attentiveness monitoring.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/ford-driver-monitoring-patents/)
 

@@ -7,7 +7,7 @@
 **Context:** BALTIMORE / PERSISTENT SURVEILLANCE SYSTEMS / SECRET PILOT  
 **Sequence:** Privately funded pilot → 32-square-mile imagery → months of use → disclosure only after investigative reporting  
 
-In 2016, Baltimore police acknowledged that aircraft operated by Persistent Surveillance Systems had been continuously photographing large portions of the city during a privately funded pilot. The program had not been publicly disclosed; contemporary reporting said the mayor, city council and spending board had not been told before the program became public.
+In 2016, investigative reporting revealed that the Baltimore Police Department had been working with Persistent Surveillance Systems to fly camera-equipped aircraft over the city. The wide-area system could photograph roughly 32 square miles at once and allow analysts to move backward and forward through archived imagery to trace vehicles or pedestrians across the city.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/baltimore-secret-aerial-surveillance/)
 
@@ -20,7 +20,7 @@ In 2016, Baltimore police acknowledged that aircraft operated by Persistent Surv
 **Context:** BALTIMORE / AERIAL IMAGERY / RETENTION / DEFENSE ACCESS  
 **Sequence:** Citywide imagery archive → undisclosed evidence source → public defenders raise exculpatory-access concerns  
 
-After Baltimore's 2016 aerial surveillance pilot became public, public defenders warned that defendants had lost opportunities to seek potentially exculpatory imagery because the system was secret. Police later told defenders that all pilot images had been saved and archived, despite a public-facing 45-day retention description associated with the program.
+The secrecy of Baltimore's original aerial-surveillance pilot created a downstream criminal-procedure problem: defense attorneys did not know the imagery existed while representing clients whose movements, police encounters or alleged offenses may have been captured from the air.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/baltimore-aerial-retention/)
 
@@ -33,7 +33,7 @@ After Baltimore's 2016 aerial surveillance pilot became public, public defenders
 **Context:** BALTIMORE / AIR PROGRAM / FOURTH AMENDMENT  
 **Sequence:** Citywide daytime movement record → six-month pilot → en banc Fourth Circuit blocks access to collected data  
 
-Baltimore revived wide-area aerial surveillance in 2020 through the Aerial Investigation Research program. In 2021, the en banc Fourth Circuit held in Leaders of a Beautiful Struggle v. Baltimore Police Department that the program's persistent tracking invaded reasonable expectations of privacy and violated the Fourth Amendment.
+Baltimore revived its aerial-surveillance partnership in 2020 as the Aerial Investigation Research program. Camera-equipped aircraft were designed to fly over the city during daylight hours and build a slow-frame-rate record that investigators could use to reconstruct movements after a crime occurred.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/leaders-beautiful-struggle-baltimore-air/)
 
@@ -46,7 +46,7 @@ Baltimore revived wide-area aerial surveillance in 2020 through the Aerial Inves
 **Context:** CALIFORNIA / CHULA VISTA / DRONE AS FIRST RESPONDER  
 **Sequence:** Drone response flights → 91+ hours of video in one month → incidental private-space footage → years of public-records litigation  
 
-A California appellate opinion says a request for Chula Vista police drone footage from March 2021 covered 537 videos totaling 91 hours, 39 minutes and 52 seconds. The city argued that footage could include faces, license plates and private backyards and estimated review/redaction would take about 229 workdays.
+Chula Vista Police Department pioneered the 'Drone as First Responder' model, dispatching drones to selected 911 calls so remote pilots can stream video to officers before ground units arrive. Journalist Arturo Castañares sought all drone footage from March 2021 under the California Public Records Act.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/chula-vista-drone-footage-custody/)
 

@@ -7,7 +7,7 @@
 **Context:** AMAZON / TIMEKEEPING SOFTWARE / COURT RECORD  
 **Sequence:** Software classification error → termination → error discovered → reinstatement and back pay  
 
-A 2026 Third Circuit opinion describes Amazon terminating Rahim Caldwell in September 2022 after its timekeeping software incorrectly recorded paid time off as unexcused shift breaks. Amazon later identified what the court called a systemic error in the software, reinstated Caldwell and agreed to provide back pay. Caldwell was later terminated again after a …
+A 2026 Third Circuit opinion describes Amazon terminating Rahim Caldwell in September 2022 after its timekeeping software incorrectly recorded paid time off as unexcused shift breaks. Amazon later identified what the court called a systemic error in the software, reinstated Caldwell and agreed to provide back pay.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/caldwell-amazon/)
 
@@ -19,7 +19,7 @@ A 2026 Third Circuit opinion describes Amazon terminating Rahim Caldwell in Sept
 **Context:** AMAZON FLEX / ALGORITHMIC MANAGEMENT / INVESTIGATIVE REPORTING  
 **Sequence:** App-generated performance record → automated management → termination email  
 
-Bloomberg reported on Stephen Normandin, a 63-year-old Army veteran who had delivered Amazon packages around Phoenix for nearly four years. Amazon Flex's automated performance-management system ultimately sent him a termination notice. Bloomberg documented other drivers who said automated evaluations failed to account for circumstances outside their control.…
+Bloomberg reported on Stephen Normandin, a 63-year-old Army veteran who had delivered Amazon packages around Phoenix for nearly four years. Amazon Flex's automated performance-management system ultimately sent him a termination notice. Bloomberg documented other drivers who said automated evaluations failed to account for circumstances outside their control.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/amazon-flex-normandin/)
 
@@ -31,7 +31,7 @@ Bloomberg reported on Stephen Normandin, a 63-year-old Army veteran who had deli
 **Context:** DELIVERY DRIVERS / AI CAMERA / WORKER TESTIMONY  
 **Sequence:** Camera observation → automated interpretation → safety event attached to worker  
 
-In interviews published by Motherboard/Vice, Amazon delivery drivers described Netradyne camera events they believed were erroneous. One driver said turning to check a side mirror before changing lanes could trigger a distracted-driving event. Drivers also described alleged false following-distance and stop-sign events, including reports involving yield sign…
+In interviews published by Motherboard/Vice, Amazon delivery drivers described Netradyne camera events they believed were erroneous. One driver said turning to check a side mirror before changing lanes could trigger a distracted-driving event. Drivers also described alleged false following-distance and stop-sign events, including reports involving yield signs or locations where they said no stop sign existed.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/amazon-netradyne/)
 
@@ -43,7 +43,7 @@ In interviews published by Motherboard/Vice, Amazon delivery drivers described N
 **Context:** AMAZON / TIME OFF TASK / CONTEXT  
 **Sequence:** Scanner inactivity → productivity inference → worker explanation existed outside the metric  
 
-In federal employment litigation, an Amazon worker challenged a termination associated with approximately 205 minutes of Time Off Task. He later testified that a repeating-pod problem required him to interact with the computer and repeatedly use a skip function rather than perform the scanner activity normally expected by the system. The court record also sa…
+In federal employment litigation, an Amazon worker challenged a termination associated with approximately 205 minutes of Time Off Task. He later testified that a repeating-pod problem required him to interact with the computer and repeatedly use a skip function rather than perform the scanner activity normally expected by the system.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/amazon-moses-tot/)
 
@@ -52,7 +52,7 @@ In federal employment litigation, an Amazon worker challenged a termination asso
 **Context:** JERSEY MIKE'S / HARRI / FACIAL RECOGNITION TIMECLOCK  
 **Sequence:** Employee face → biometric identity check → attendance record → payroll/compliance workflow  
 
-Harri markets a biometric timeclock to hospitality employers. In a Jersey Mike's playbook published by Harri, the company says Jersey Mike's team members can clock in and out using facial-recognition technology. Harri says the system is intended to ensure the correct employee is present, reduce buddy punching and time theft, manage breaks and deductions, and…
+Harri markets a biometric timeclock to hospitality employers. In a Jersey Mike's playbook published by Harri, the company says Jersey Mike's team members can clock in and out using facial-recognition technology. Harri says the system is intended to ensure the correct employee is present, reduce buddy punching and time theft, manage breaks and deductions, and give operators labor and compliance reporting.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/harri-jersey-mikes/)
 

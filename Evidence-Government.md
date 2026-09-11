@@ -7,7 +7,7 @@
 **Context:** NEW YORK / FLOCK / ALLEGED INSIDER ABUSE  
 **Sequence:** Authorized law-enforcement account → thousands of alleged personal searches → criminal investigation and arrest  
 
-In September 2026, authorities accused an Albany County Sheriff's Office investigator of making more than 4,000 unauthorized Flock Safety searches, including roughly 3,000 searches concerning an ex-girlfriend's vehicle. The allegations are pending and should not be treated as an adjudicated finding.
+In September 2026, an Albany County Sheriff's Office investigator was arrested after authorities alleged that he repeatedly used Flock Safety's license-plate-reader network for unauthorized personal searches.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/albany-flock-ex-girlfriend/)
 
@@ -20,7 +20,7 @@ In September 2026, authorities accused an Albany County Sheriff's Office investi
 **Sequence:** Police ALPR access → alleged searches involving former partners / employer → internal investigations  
 **Geography:** IL  
 
-ABC7 Chicago reported in 2026 that records obtained from Chicago-area police agencies documented multiple investigations into officers' alleged personal use of Flock Safety searches, including searches connected to former romantic partners and a former employer.
+In 2026, ABC7 Chicago's I-Team reported results from public-records requests sent to approximately 130 law-enforcement agencies concerning misuse of Flock Safety license-plate-reader searches. Records documented multiple Chicago-area investigations involving officers accused of searches for personal rather than legitimate law-enforcement purposes.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/illinois-flock-officer-misuse/)
 
@@ -34,7 +34,7 @@ ABC7 Chicago reported in 2026 that records obtained from Chicago-area police age
 **Sequence:** Designation challenged → CPD said it could not verify it  
 **Geography:** Chicago, Cook County, IL  
 
-Chicago's Inspector General documented litigation brought by Wilmer Catalan-Ramirez after CPD gang information was shared beyond the department. Catalan-Ramirez alleged that the designation affected immigration relief and left him vulnerable to deportation. The City settled the case in 2017, and CPD acknowledged that it could not verify that he was a gang me…
+Chicago's Inspector General documented litigation brought by Wilmer Catalan-Ramirez after CPD gang information was shared beyond the department. Catalan-Ramirez alleged that the designation affected immigration relief and left him vulnerable to deportation. The City settled the case in 2017, and CPD acknowledged that it could not verify that he was a gang member.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/catalan/)
 
@@ -48,7 +48,7 @@ Chicago's Inspector General documented litigation brought by Wilmer Catalan-Rami
 **Sequence:** 9.1% of dispositions documented gun-related criminal evidence  
 **Geography:** Chicago, Cook County, IL  
 
-Chicago OIG analyzed ShotSpotter alerts from January 2020 through May 2021. It identified 50,176 alerts confirmed by ShotSpotter as probable gunfire and dispatched to CPD. Of the 41,830 responses with a recorded disposition, 4,556—9.1%—documented evidence of a gun-related criminal offense. Only 1,056 of all 50,176 dispatched alerts, or 2.1%, shared an event …
+Chicago OIG analyzed ShotSpotter alerts from January 2020 through May 2021. It identified 50,176 alerts confirmed by ShotSpotter as probable gunfire and dispatched to CPD. Of the 41,830 responses with a recorded disposition, 4,556—9.1%—documented evidence of a gun-related criminal offense. Only 1,056 of all 50,176 dispatched alerts, or 2.1%, shared an event number with a documented investigatory stop.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/shotspotter/)
 
@@ -61,7 +61,7 @@ Chicago OIG analyzed ShotSpotter alerts from January 2020 through May 2021. It i
 **Sequence:** OIG: unreliable scores and tiers among major concerns  
 **Geography:** Chicago, Cook County, IL  
 
-CPD spent years developing the Strategic Subject List and its successor, the Crime and Victimization Risk Model, with $3.8 million in federal grants. The models attempted to predict whether a person would become a “party to violence”—either a victim or an offender in a shooting. Chicago OIG identified concerns including unreliable risk scores and tiers, inad…
+CPD spent years developing the Strategic Subject List and its successor, the Crime and Victimization Risk Model, with $3.8 million in federal grants. The models attempted to predict whether a person would become a “party to violence”—either a victim or an offender in a shooting.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/ssl/)
 
@@ -74,7 +74,7 @@ CPD spent years developing the Strategic Subject List and its successor, the Cri
 **Context:** MICHIGAN / FACIAL RECOGNITION  
 **Sequence:** Wrongfully arrested → case settled → Detroit policy changed  
 
-Detroit police investigated a watch theft using a low-quality still from surveillance video. A facial-recognition search returned Robert Williams as a possible match. Police then placed his photograph into a lineup and ultimately obtained an arrest warrant. Williams was arrested in front of his family and detained for roughly 30 hours even though he was not …
+Detroit police investigated a watch theft using a low-quality still from surveillance video. A facial-recognition search returned Robert Williams as a possible match. Police then placed his photograph into a lineup and ultimately obtained an arrest warrant. Williams was arrested in front of his family and detained for roughly 30 hours even though he was not the man in the surveillance image.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/robert-williams/)
 
@@ -87,7 +87,7 @@ Detroit police investigated a watch theft using a low-quality still from surveil
 **Context:** MICHIGAN / FACIAL RECOGNITION  
 **Sequence:** Eight months pregnant when arrested · civil litigation followed  
 
-Porcha Woodruff alleged that Detroit police wrongfully arrested her in 2023 after an investigation involving a facial-recognition match. She was eight months pregnant at the time. The ACLU described her case as the third known allegation in three years of a Detroit wrongful arrest based on reliance on a false facial-recognition match. Because litigation invo…
+Porcha Woodruff alleged that Detroit police wrongfully arrested her in 2023 after an investigation involving a facial-recognition match. She was eight months pregnant at the time. The ACLU described her case as the third known allegation in three years of a Detroit wrongful arrest based on reliance on a false facial-recognition match.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/woodruff/)
 
@@ -100,7 +100,7 @@ Porcha Woodruff alleged that Detroit police wrongfully arrested her in 2023 afte
 **Context:** ARKANSAS / FLOCK / ALPR  
 **Sequence:** Wrong plate read → high-risk stop → error discovered  
 
-In February 2026, according to reporting compiled by the Institute for Justice, a Flock camera in Sherwood, Arkansas misread an SUV's license plate. Officers detained an innocent couple at gunpoint while their six-week-old baby remained in the vehicle. Officers released them after determining that the alert did not identify their vehicle correctly. An ALPR a…
+In February 2026, according to reporting compiled by the Institute for Justice, a Flock camera in Sherwood, Arkansas misread an SUV's license plate. Officers detained an innocent couple at gunpoint while their six-week-old baby remained in the vehicle. Officers released them after determining that the alert did not identify their vehicle correctly.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/flock-arkansas/)
 
@@ -113,7 +113,7 @@ In February 2026, according to reporting compiled by the Institute for Justice, 
 **Sequence:** 11 months jailed → case dismissed for insufficient evidence  
 **Geography:** Chicago, Cook County, IL  
 
-Michael Williams, a 65-year-old Chicago man, was charged with murder after Safarian Herring was fatally shot while riding in Williams' vehicle. An Associated Press investigation found that ShotSpotter evidence became an important part of the prosecution's theory about where the shot originated. Williams maintained that another vehicle pulled alongside his ca…
+Michael Williams, a 65-year-old Chicago man, was charged with murder after Safarian Herring was fatally shot while riding in Williams' vehicle. An Associated Press investigation found that ShotSpotter evidence became an important part of the prosecution's theory about where the shot originated. Williams maintained that another vehicle pulled alongside his car and someone inside it fired the shot.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/michael-williams/)
 
@@ -128,7 +128,7 @@ Michael Williams, a 65-year-old Chicago man, was charged with murder after Safar
 **Sequence:** Bad data + broad access + weak correction process  
 **Geography:** Chicago, Cook County, IL  
 
-Chicago OIG's review found systemic weaknesses in CPD's gang information practices: gang data existed in multiple repositories, lacked consistent controls, could contain contradictory information, and was shared with outside agencies. The review also found that people were not notified when they were designated and that CPD lacked a clear process for a perso…
+Chicago OIG's review found systemic weaknesses in CPD's gang information practices: gang data existed in multiple repositories, lacked consistent controls, could contain contradictory information, and was shared with outside agencies. The review also found that people were not notified when they were designated and that CPD lacked a clear process for a person to challenge or correct a designation.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/gang-data-quality/)
 
@@ -141,7 +141,7 @@ Chicago OIG's review found systemic weaknesses in CPD's gang information practic
 **Context:** MICHIGAN / FACIAL RECOGNITION  
 **Sequence:** False match → wrongful arrest  
 
-Michael Oliver was publicly identified in 2020 as the second known person in the United States wrongfully arrested following a false facial-recognition match. His case followed Robert Williams' and helped establish that the Williams arrest was not merely a one-off anomaly. Illinois relevance: The lesson is not that Illinois uses Detroit's exact workflow. It …
+Michael Oliver was publicly identified in 2020 as the second known person in the United States wrongfully arrested following a false facial-recognition match. His case followed Robert Williams' and helped establish that the Williams arrest was not merely a one-off anomaly.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/michael-oliver/)
 
@@ -154,7 +154,7 @@ Michael Oliver was publicly identified in 2020 as the second known person in the
 **Context:** NEW JERSEY / FACIAL RECOGNITION  
 **Sequence:** False face match → 10 days jailed → civil challenge  
 
-Woodbridge police investigating a shoplifting case had fingerprints, DNA and other physical evidence connected to the actual suspect. Police nevertheless relied on a false facial-recognition result identifying Nijeer Parks. Parks was arrested in 2019 and spent ten days in jail. The case is especially useful for understanding automation bias: surveillance did…
+Woodbridge police investigating a shoplifting case had fingerprints, DNA and other physical evidence connected to the actual suspect. Police nevertheless relied on a false facial-recognition result identifying Nijeer Parks. Parks was arrested in 2019 and spent ten days in jail.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/nijeer-parks/)
 
@@ -167,7 +167,7 @@ Woodbridge police investigating a shoplifting case had fingerprints, DNA and oth
 **Context:** UNITED STATES / FACIAL RECOGNITION  
 **Sequence:** 14 known wrongful arrests catalogued by ACLU in May 2026  
 
-In May 2026, the ACLU catalogued fourteen known wrongful arrests in which police reliance on facial-recognition technology played a role. The cases spanned multiple states and investigative workflows. Some involved suggestive photo lineups built around a face-search candidate; others involved officers visually “confirming” a bad algorithmic result. The numbe…
+In May 2026, the ACLU catalogued fourteen known wrongful arrests in which police reliance on facial-recognition technology played a role. The cases spanned multiple states and investigative workflows. Some involved suggestive photo lineups built around a face-search candidate; others involved officers visually “confirming” a bad algorithmic result.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/fr-national-pattern/)
 
@@ -179,7 +179,7 @@ In May 2026, the ACLU catalogued fourteen known wrongful arrests in which police
 **Context:** UNITED STATES / AUTOMATED LICENSE PLATE READERS  
 **Sequence:** Different failure source → same roadside consequence  
 
-A 2026 Institute for Justice review collected numerous incidents in which ALPR-driven alerts contributed to innocent motorists being pulled over, detained at gunpoint or jailed. The underlying error was not always the camera itself: cases involved optical misreads, incorrect human data entry, stale or incorrect hotlist information, and failures to verify an …
+A 2026 Institute for Justice review collected numerous incidents in which ALPR-driven alerts contributed to innocent motorists being pulled over, detained at gunpoint or jailed. The underlying error was not always the camera itself: cases involved optical misreads, incorrect human data entry, stale or incorrect hotlist information, and failures to verify an alert before escalating a stop.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/alpr-error-pattern/)
 
@@ -192,7 +192,7 @@ A 2026 Institute for Justice review collected numerous incidents in which ALPR-d
 **Sequence:** State restriction → prohibited access found → access ordered terminated  
 **Geography:** IL  
 
-In August 2025, Illinois Secretary of State Alexi Giannoulias announced that an audit had found Flock Safety in violation of state law after U.S. Customs and Border Protection was given access to Illinois license-plate-reader data. The Secretary of State ordered Flock to terminate CBP's access to Illinois data. This case is fundamentally different from a fal…
+In August 2025, Illinois Secretary of State Alexi Giannoulias announced that an audit had found Flock Safety in violation of state law after U.S. Customs and Border Protection was given access to Illinois license-plate-reader data. The Secretary of State ordered Flock to terminate CBP's access to Illinois data.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/flock-cbp/)
 
@@ -205,7 +205,7 @@ In August 2025, Illinois Secretary of State Alexi Giannoulias announced that an 
 **Sequence:** Interstate network access → Illinois legal safeguards tested  
 **Geography:** Mount Prospect, Cook County, IL  
 
-A June 2025 Village of Oak Park memorandum discussing automatic license-plate readers described concerns arising from nationwide Flock searches by Illinois law-enforcement agencies. The memo identified Mount Prospect Police Department as having assisted a Texas sheriff's department in locating a missing person reportedly connected to a self-administered abor…
+A June 2025 Village of Oak Park memorandum discussing automatic license-plate readers described concerns arising from nationwide Flock searches by Illinois law-enforcement agencies. The memo identified Mount Prospect Police Department as having assisted a Texas sheriff's department in locating a missing person reportedly connected to a self-administered abortion investigation. It also described hundreds of immigration-related nationwide searches associated with Mount Prospect's system.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/mount-prospect-alpr/)
 
@@ -218,7 +218,7 @@ A June 2025 Village of Oak Park memorandum discussing automatic license-plate re
 **Sequence:** Local oversight made the error rate visible  
 **Geography:** Oak Park, Cook County, IL  
 
-Oak Park is unusually useful as an Illinois case because the village published information about traffic stops prompted by its ALPR system. Independent analysis of those records identified erroneous stops attributed to data problems or officer error, rather than relying only on a vendor's advertised recognition accuracy. Oak Park later ended its Flock progra…
+Oak Park is unusually useful as an Illinois case because the village published information about traffic stops prompted by its ALPR system. Independent analysis of those records identified erroneous stops attributed to data problems or officer error, rather than relying only on a vendor's advertised recognition accuracy.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/oak-park-flock-errors/)
 
@@ -231,7 +231,7 @@ Oak Park is unusually useful as an Illinois case because the village published i
 **Context:** TENNESSEE / FLOCK / OCR ERROR  
 **Sequence:** O / 0 confusion → wrong vehicle alert → high-risk stop  
 
-In Morristown, Tennessee, a Flock ALPR reportedly confused the letter O with the number zero. Police detained two grandparents at gunpoint while their three-year-old granddaughter was in the vehicle before the mistake was resolved. Failure mode: Optical character recognition. A tiny transcription difference can radically change the threat officers believe th…
+In Morristown, Tennessee, a Flock ALPR reportedly confused the letter O with the number zero. Police detained two grandparents at gunpoint while their three-year-old granddaughter was in the vehicle before the mistake was resolved.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/alpr-morristown/)
 
@@ -243,7 +243,7 @@ In Morristown, Tennessee, a Flock ALPR reportedly confused the letter O with the
 **Context:** OHIO / FLOCK / OCR ERROR  
 **Sequence:** Wrong character → detention at gunpoint → police dog deployed  
 
-In Toledo, Ohio, a Flock camera reportedly interpreted a 7 as a 2. The resulting alert led officers to detain an innocent driver at gunpoint; reporting collected by the Institute for Justice says a police dog was deployed against him and he was held for hours before the mistake was resolved. Why it matters: “They'll just check the plate and let you go” under…
+In Toledo, Ohio, a Flock camera reportedly interpreted a 7 as a 2. The resulting alert led officers to detain an innocent driver at gunpoint; reporting collected by the Institute for Justice says a police dog was deployed against him and he was held for hours before the mistake was resolved.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/alpr-toledo/)
 
@@ -255,7 +255,7 @@ In Toledo, Ohio, a Flock camera reportedly interpreted a 7 as a 2. The resulting
 **Context:** FLORIDA / ALPR / WRONG INFERENCE  
 **Sequence:** Vehicle association → arrest → 13 days jailed → error discovered  
 
-In Volusia County, Florida, investigators reportedly associated an innocent person's vehicle with a fatal crash using ALPR imagery. The person spent 13 days in jail before authorities discovered the mistake. Failure mode: Human inference. The camera does not have to misread a character if investigators draw the wrong conclusion from otherwise accurate survei…
+In Volusia County, Florida, investigators reportedly associated an innocent person's vehicle with a fatal crash using ALPR imagery. The person spent 13 days in jail before authorities discovered the mistake.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/alpr-volusia/)
 
@@ -267,7 +267,7 @@ In Volusia County, Florida, investigators reportedly associated an innocent pers
 **Context:** CALIFORNIA / ALPR / PRE-FLOCK  
 **Sequence:** False stolen-car alert → guns drawn → handcuffed and detained  
 
-San Francisco police stopped Denise Green after an automated license-plate reader incorrectly associated her Lexus with a stolen vehicle. The resulting encounter involved multiple officers, drawn firearms, handcuffing and detention before police determined that her vehicle was not the stolen car. The case later produced federal appellate litigation, making i…
+San Francisco police stopped Denise Green after an automated license-plate reader incorrectly associated her Lexus with a stolen vehicle. The resulting encounter involved multiple officers, drawn firearms, handcuffing and detention before police determined that her vehicle was not the stolen car.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/denise-green/)
 
@@ -279,7 +279,7 @@ San Francisco police stopped Denise Green after an automated license-plate reade
 **Context:** PENNSYLVANIA / ALPR / OFFICIAL MISUSE  
 **Sequence:** Authorized access → personal surveillance → criminal consequences  
 
-A Pennsylvania police officer was accused of using law-enforcement license-plate-reader systems to monitor his estranged wife's vehicle for personal purposes. Reporting described hundreds of queries. He later pleaded guilty to stalking and official oppression. Nothing about this failure requires an inaccurate camera. The danger comes from a legitimate survei…
+A Pennsylvania police officer was accused of using law-enforcement license-plate-reader systems to monitor his estranged wife's vehicle for personal purposes. Reporting described hundreds of queries. He later pleaded guilty to stalking and official oppression.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/alpr-stalking/)
 
@@ -292,7 +292,7 @@ A Pennsylvania police officer was accused of using law-enforcement license-plate
 **Sequence:** Legal safeguard → no usable audit trail → compliance difficult to verify  
 **Geography:** Chicago, Cook County, IL  
 
-Illinois' Citizen Privacy Protection Act restricts law-enforcement use of cell-site simulators and generally requires a warrant. But the ACLU of Illinois reported that Chicago Police Department Tech Lab personnel testified that they kept no log or electronic record of Stingray deployments and had no written regulations limiting use. According to the ACLU's r…
+Illinois' Citizen Privacy Protection Act restricts law-enforcement use of cell-site simulators and generally requires a warrant. But the ACLU of Illinois reported that Chicago Police Department Tech Lab personnel testified that they kept no log or electronic record of Stingray deployments and had no written regulations limiting use.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/chicago-stingray-records/)
 
@@ -304,7 +304,7 @@ Illinois' Citizen Privacy Protection Act restricts law-enforcement use of cell-s
 **Context:** MARYLAND / HAILSTORM / STINGRAY / DISCOVERY  
 **Sequence:** Secret location technique → discovery fight → evidence suppressed  
 
-In State v. Andrews , Baltimore police used a Hailstorm cell-site simulator to precisely locate Andrews' phone inside a residence. Court records show that initial prosecution disclosures failed to reveal the method used to find him. When defense counsel specifically requested that information, the State responded that it did not possess information about the…
+In State v. Andrews, Baltimore police used a Hailstorm cell-site simulator to precisely locate Andrews' phone inside a residence. Court records show that initial prosecution disclosures failed to reveal the method used to find him. When defense counsel specifically requested that information, the State responded that it did not possess information about the method. Months later, the prosecutor told the defense that she understood a Stingray had been used and was waiting for the paperwork.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/andrews-stingray/)
 
@@ -316,7 +316,7 @@ In State v. Andrews , Baltimore police used a Hailstorm cell-site simulator to p
 **Context:** FLORIDA / STINGRAY / JUDICIAL OVERSIGHT  
 **Sequence:** ~200 deployments → warrantless / undisclosed technique → secrecy challenged  
 
-Records and testimony later made public showed Tallahassee Police had used Stingray technology approximately 200 or more times between 2007 and August 2010. The ACLU reported that appellate judges revealed those uses had occurred without police disclosing Stingray use to a judge in order to obtain a warrant. In one case, a detective described driving a vehic…
+Records and testimony later made public showed Tallahassee Police had used Stingray technology approximately 200 or more times between 2007 and August 2010. The ACLU reported that appellate judges revealed those uses had occurred without police disclosing Stingray use to a judge in order to obtain a warrant.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/tallahassee-stingray/)
 
@@ -329,7 +329,7 @@ Records and testimony later made public showed Tallahassee Police had used Sting
 **Context:** FLORIDA / STINGRAY / PUBLIC RECORDS  
 **Sequence:** Records requested → inspection arranged → federal agents take records → litigation follows  
 
-In 2014, the ACLU of Florida sought applications and judicial orders connected to Sarasota Police Department cell-site-simulator use. The city initially identified responsive records. According to court filings, rather than providing them, a Sarasota detective alerted the U.S. Marshals Service, which took possession of the documents and asserted that they we…
+In 2014, the ACLU of Florida sought applications and judicial orders connected to Sarasota Police Department cell-site-simulator use. The city initially identified responsive records. According to court filings, rather than providing them, a Sarasota detective alerted the U.S. Marshals Service, which took possession of the documents and asserted that they were federal records because the detective had acted as a federally deputized officer.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/sarasota-stingray-records/)
 
@@ -342,7 +342,7 @@ In 2014, the ACLU of Florida sought applications and judicial orders connected t
 **Context:** FLORIDA / CELL-SITE SIMULATORS / SCALE  
 **Sequence:** Secretive technology ≠ rare technology  
 
-Documents obtained by the ACLU included a 2014 Florida Department of Law Enforcement email identifying 1,835 uses of cell-site-simulator equipment, apparently spanning state and local investigations. Tallahassee records separately listed more than 250 investigations from 2007 through early 2014, including ordinary robbery, burglary, theft and wanted-person i…
+Documents obtained by the ACLU included a 2014 Florida Department of Law Enforcement email identifying 1,835 uses of cell-site-simulator equipment, apparently spanning state and local investigations. Tallahassee records separately listed more than 250 investigations from 2007 through early 2014, including ordinary robbery, burglary, theft and wanted-person investigations.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/florida-stingray-scale/)
 
@@ -355,7 +355,7 @@ Documents obtained by the ACLU included a 2014 Florida Department of Law Enforce
 **Sequence:** Public posts → automated monitoring → political activity enters police intelligence workflow  
 **Geography:** Chicago, Cook County, IL  
 
-Records obtained through Illinois FOIA litigation showed that Chicago Police contracted with Geofeedia from 2014 to 2016 and later used Dunami for social-media analysis. ACLU of Illinois records also documented CPD monitoring social media around protests and gatherings associated with the January 2017 presidential inauguration. The concern is not that lookin…
+Records obtained through Illinois FOIA litigation showed that Chicago Police contracted with Geofeedia from 2014 to 2016 and later used Dunami for social-media analysis. ACLU of Illinois records also documented CPD monitoring social media around protests and gatherings associated with the January 2017 presidential inauguration.
 
 [Full evidence entry](https://norec.us/surveillance/evidence/cpd-geofeedia/)
 
@@ -369,7 +369,7 @@ Records obtained through Illinois FOIA litigation showed that Chicago Police con
 **Sequence:** Program publicly announced → records withheld → litigation and contempt order → policy disclosed  
 **Geography:** Chicago, Cook County, IL  
 
-In August 2020, Chicago announced an expanded 20-person social-media monitoring effort following months of protests. CPD subsequently created its Confidential Analytics Section within the Bureau of Counterterrorism. According to records later obtained by the ACLU of Illinois, its mandate extended beyond looting or spontaneous gatherings to social-media use f…
+In August 2020, Chicago announced an expanded 20-person social-media monitoring effort following months of protests. CPD subsequently created its Confidential Analytics Section within the Bureau of Counterterrorism. According to records later obtained by the ACLU of Illinois, its mandate extended beyond looting or spontaneous gatherings to social-media use for any “valid law enforcement purpose.”
 
 [Full evidence entry](https://norec.us/surveillance/evidence/cpd-confidential-analytics/)
 

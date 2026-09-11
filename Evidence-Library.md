@@ -12,4 +12,6 @@ The current dataset contains **82 structured evidence records**.
 - [[Evidence-Aerial-Drones|Aerial / Drones]] — 4 cases
 - [[Evidence-Data-Brokers-Infrastructure|Data Brokers / Infrastructure]] — 4 cases
 
-A case study is not an error rate. The library documents real consequences without turning anecdotes into unsupported statistics.
+## How to read these records
+
+A case study is not an error rate. The library documents real consequences and failure modes without turning anecdotes into unsupported statistics.
