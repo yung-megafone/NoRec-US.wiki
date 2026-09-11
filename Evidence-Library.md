@@ -2,15 +2,15 @@
 
 The current dataset contains **82 structured evidence records**.
 
-- [[Evidence-Government|Government]] — 29 cases
-- [[Evidence-Workplace|Workplace]] — 5 cases
-- [[Evidence-Consumer-Retail|Consumer / Retail]] — 12 cases
-- [[Evidence-Private-Residential|Private / Residential]] — 7 cases
-- [[Evidence-Students-Schools|Students / Schools]] — 8 cases
-- [[Evidence-Health-Reproductive|Health / Reproductive]] — 7 cases
-- [[Evidence-Biometrics|Biometrics]] — 6 cases
-- [[Evidence-Aerial-Drones|Aerial / Drones]] — 4 cases
-- [[Evidence-Data-Brokers-Infrastructure|Data Brokers / Infrastructure]] — 4 cases
+- [[Government|Evidence-Government]] — 29 cases
+- [[Workplace|Evidence-Workplace]] — 5 cases
+- [[Consumer / Retail|Evidence-Consumer-Retail]] — 12 cases
+- [[Private / Residential|Evidence-Private-Residential]] — 7 cases
+- [[Students / Schools|Evidence-Students-Schools]] — 8 cases
+- [[Health / Reproductive|Evidence-Health-Reproductive]] — 7 cases
+- [[Biometrics|Evidence-Biometrics]] — 6 cases
+- [[Aerial / Drones|Evidence-Aerial-Drones]] — 4 cases
+- [[Data Brokers / Infrastructure|Evidence-Data-Brokers-Infrastructure]] — 4 cases
 
 ## How to read these records
 
